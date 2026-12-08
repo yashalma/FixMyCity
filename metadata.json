@@ -1,0 +1,5 @@
+{
+  "name": "FixMyCity",
+  "description": "A community-driven platform for reporting and tracking civic issues to improve your neighborhood.",
+  "requestFramePermissions": ["geolocation", "camera"]
+}
